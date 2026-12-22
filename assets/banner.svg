@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="280" viewBox="0 0 1000 280" role="img" aria-labelledby="title desc">
+<title id="title">SNPY</title><desc id="desc">Build. Learn. Iterate.</desc>
+<defs><linearGradient id="background" x2="1" y2="1"><stop stop-color="#101A2D"/><stop offset="1" stop-color="#0B1018"/></linearGradient><linearGradient id="accent"><stop stop-color="#4EE6C4"/><stop offset="1" stop-color="#64A7FF"/></linearGradient><pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#7995B4" stroke-opacity=".09"/></pattern></defs>
+<rect width="1000" height="280" rx="24" fill="url(#background)"/><rect width="1000" height="280" rx="24" fill="url(#grid)"/>
+<path d="M675 0 1000 0 1000 280 768 280 878 140Z" fill="#19283C" opacity=".8"/>
+<path d="M730 52 824 140 730 228M826 52 920 140 826 228" stroke="url(#accent)" stroke-width="2.5" fill="none" opacity=".68"/>
+<circle cx="824" cy="140" r="5" fill="#4EE6C4"/><circle cx="920" cy="140" r="5" fill="#64A7FF"/>
+<rect x="58" y="52" width="9" height="9" rx="2" fill="#4EE6C4"/>
+<text x="78" y="61" fill="#7F9CB8" font-family="monospace" font-size="16" letter-spacing="3">GITHUB / PORTFOLIO</text>
+<text x="55" y="161" fill="#F1F6FC" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="100" letter-spacing="-5">SNPY<tspan fill="#4EE6C4">.</tspan></text>
+<rect x="61" y="189" width="76" height="4" rx="2" fill="url(#accent)"/>
+<text x="60" y="235" fill="#A5B9CF" font-family="Arial, Helvetica, sans-serif" font-size="27" letter-spacing="1.8">BUILD. LEARN. ITERATE.</text>
+<rect x="1" y="1" width="998" height="278" rx="23" stroke="#31435A" fill="none"/>
+</svg>
