@@ -1,16 +1,28 @@
-## Hi there 👋
+<p align="center">
+  <img src="./assets/banner.svg" alt="SNPY — Build. Learn. Iterate." width="100%" />
+</p>
 
-<!--
-**lSNPYl/lSNPYl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">Привет, я SNPY 👋</h3>
+<p align="center">Разрабатываю приложения, изучаю технологии и превращаю идеи в работающие прототипы.</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## ✦ Сейчас в фокусе
+
+- **Веб-разработка** — удобные интерфейсы и практичные цифровые продукты.
+- **AI & RAG** — работа с документами, эмбеддингами и семантическим поиском.
+- **Качество разработки** — тестирование, понятный код и развитие по небольшим этапам.
+
+## ▸ Публичные проекты
+
+| Проект | Описание |
+| :--- | :--- |
+| [**rag_system**](https://github.com/lSNPYl/rag_system) | Учебный проект на Python: извлечение текста из PDF и эксперименты с поиском по смыслу. |
+
+## ◈ Направления, которые изучаю
+
+`Python` · `Web development` · `AI applications` · `Git & GitHub`
+
+---
+
+<p align="center"><sub>BUILD • LEARN • ITERATE</sub></p>
